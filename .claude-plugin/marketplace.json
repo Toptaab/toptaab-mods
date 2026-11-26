@@ -28,7 +28,7 @@
         "source": "github",
         "repo": "Toptaab/terminal-look"
       },
-      "description": "Make the Claude desktop app look like a terminal: green CRT, amber VT, or plain Pro, with slow scanlines."
+      "description": "Terminal color schemes for the Claude desktop app: your Terminal.app look, Claude Code's CLI colors, Dracula, Solarized, Nord and more."
     }
   ]
 }
