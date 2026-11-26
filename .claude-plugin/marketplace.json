@@ -1,17 +1,34 @@
 {
   "name": "toptaab-mods",
   "description": "Claude Code mods by Toptaab.",
-  "owner": { "name": "Toptaab" },
+  "owner": {
+    "name": "Toptaab"
+  },
   "plugins": [
     {
       "name": "token-garden",
-      "source": { "source": "git-subdir", "url": "https://github.com/Toptaab/token-garden.git", "path": "plugins/token-garden" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Toptaab/token-garden.git",
+        "path": "plugins/token-garden"
+      },
       "description": "A live forecast of the context window and rate limits, in the band above the prompt."
     },
     {
       "name": "agent-roster",
-      "source": { "source": "github", "repo": "Toptaab/agent-roster" },
+      "source": {
+        "source": "github",
+        "repo": "Toptaab/agent-roster"
+      },
       "description": "A live pane of every agent in the session, each a pixel Claude at work, with its tokens and status."
+    },
+    {
+      "name": "terminal-look",
+      "source": {
+        "source": "github",
+        "repo": "Toptaab/terminal-look"
+      },
+      "description": "Make the Claude desktop app look like a terminal: green CRT, amber VT, or plain Pro, with slow scanlines."
     }
   ]
 }

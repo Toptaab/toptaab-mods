@@ -27,7 +27,7 @@ If the marketplace is already added, run `claude plugin marketplace update topta
 
 ```
 claude plugin marketplace add Toptaab/toptaab-mods
-for p in token-garden agent-roster; do claude plugin install "$p@toptaab-mods"; done
+for p in token-garden agent-roster terminal-look; do claude plugin install "$p@toptaab-mods"; done
 ```
 
 Or paste this prompt into Claude Code:
@@ -50,6 +50,7 @@ Then tell the user which mods were installed and to type `/reload-plugins` or re
 
 - **[token-garden](https://github.com/Toptaab/token-garden)**: a live forecast of the context window and rate limits, in the band above the prompt.
 - **[agent-roster](https://github.com/Toptaab/agent-roster)**: a live pane of every agent in the session, each a pixel Clawd at work, with its tokens and status.
+- **[terminal-look](https://github.com/Toptaab/terminal-look)**: makes the desktop app look like a terminal (green CRT, amber VT or Pro), switched with `/terminal-look`.
 
 ## Adding a mod
 
